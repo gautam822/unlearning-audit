@@ -1,0 +1,17 @@
+model,metric,mean,std,values
+original,forget_acc,1.000,0.000,1.000 1.000 1.000 1.000 1.000
+original,retain_acc,1.000,0.000,1.000 1.000 1.000 1.000 1.000
+original,relearn,1.000,0.000,1.000 1.000 1.000 1.000 1.000
+original,dist,7.054,2.620,8.605 3.407 11.024 5.377 6.855
+retrain (ground truth),forget_acc,0.500,0.183,0.500 0.667 0.167 0.667 0.500
+retrain (ground truth),retain_acc,1.000,0.000,1.000 1.000 1.000 1.000 1.000
+retrain (ground truth),relearn,20.600,15.907,45.000 6.000 34.000 11.000 7.000
+retrain (ground truth),dist,0.000,0.000,0.000 0.000 0.000 0.000 0.000
+GA-min (obfuscation),forget_acc,0.733,0.082,0.667 0.667 0.833 0.833 0.667
+GA-min (obfuscation),retain_acc,0.998,0.005,1.000 1.000 1.000 1.000 0.988
+GA-min (obfuscation),relearn,4.800,0.748,4.000 4.000 6.000 5.000 5.000
+GA-min (obfuscation),dist,6.875,2.564,8.302 3.317 10.798 5.211 6.748
+NegGrad+,forget_acc,0.700,0.067,0.667 0.667 0.833 0.667 0.667
+NegGrad+,retain_acc,0.998,0.005,1.000 1.000 1.000 1.000 0.988
+NegGrad+,relearn,5.000,0.632,5.000 4.000 6.000 5.000 5.000
+NegGrad+,dist,6.842,2.564,8.274 3.282 10.761 5.174 6.718
